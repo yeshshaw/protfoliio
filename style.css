@@ -1,0 +1,371 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #1e1e1e;
+    line-height: 1.6;
+}
+.main-container {
+
+  display: grid;
+  max-width: 1200px;
+  margin: auto;
+  grid-template-columns: 250px 1fr;
+  gap: 40px;
+  padding-top: 20px;
+}
+
+
+.sidebar {
+  background: #2a2a2a;
+  padding: 40px;
+  color: white;
+  height: 90vh;
+  border: 1px solid #3a3a3a;
+  border-radius:  16px;
+  position: sticky;
+  top: 20px;
+}
+.main_content {
+  background: #2a2a2a;
+  padding: 40px;
+
+  border: 1px solid #3a3a3a;
+  border-radius:  16px;
+}
+
+/* profile section  */
+/* .profile{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  padding: 20px ;
+  background: linear-gradient(red , yellow , green, blue, indigo, violet);
+} */
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  padding: 2px ;
+  background: linear-gradient(rgba(238, 4, 4, 0.964) , rgb(247, 247, 5) , rgb(3, 249, 3), rgb(6, 6, 242), rgb(147, 5, 249), rgb(243, 3, 243));
+  object-fit: cover;
+  border: 20px solid #ece2e2;
+}
+#icon{
+  border: 10px solid #0d0d0d;
+}
+
+.profile h2 {
+  margin-bottom: 5px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 15px;
+  color: #e0e0e0;
+}
+.profile p {
+  background-color: #1e1e1e;
+  padding: 5px 15px;
+  color: #FFBF00;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  display: inline-block;
+  margin-top: 10px;
+
+}
+.profile{
+  text-align: center;
+}
+/* contact section  */
+.contact{
+
+  margin-top: 30px;
+  border-top: 2px solid #3a3a3a;
+  padding-top: 20px;
+}
+
+.label{
+  font-size: 0.8rem;
+  color: #a0a0a0;
+
+  font-weight: 500;
+}
+
+.value{
+  color: #e0e0e0;
+  text-decoration: none; 
+}
+
+.email, .phone, .address {
+  margin-bottom: 15px;
+}
+
+
+/* social media icons */
+
+.social{
+  margin-top: 30px;
+  border-top: 2px solid #3a3a3a;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.social img{
+  width: 24px;
+  height: 24px;
+  filter: grayscale(1) invert(0.7);
+  margin: 5px;
+  transition: filter 0.3s ease;
+
+
+}
+
+.social img:hover{
+  filter: grayscale(0) invert(0);
+  cursor: pointer;
+}
+
+/* navigation styles */
+
+#navigation{
+  
+  border-bottom: 2px solid  #3a3a3a;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+ 
+}
+
+nav {
+  display: flex;
+  gap: 20px  ;
+  justify-content: flex-end;
+
+}
+
+nav a {
+  text-decoration: none; 
+  font-weight: 500;
+  color: #a0a0a0;
+  transition: color 0.3s ease;
+
+}
+
+.active , nav a:hover {
+  color: #FFBF00;
+}
+/*  about me */
+
+.heading {
+  color: #e0e0e0;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.line {
+  height: 5px ;
+  width:  60px;
+
+  background-color: #FFBF00;
+
+  margin-bottom: 20px;
+}
+.content {
+  text-align: justify;
+  color: #c0c0c0;
+
+}
+#about {
+  margin-bottom: 40px;
+}
+
+/* Skills section */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 30px;
+}
+.items {
+  background-color: #1e1e1e;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #3a3a3a;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 20px;
+
+}
+.items img {
+  width: 48px;
+  height: 48px;
+  filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(101%) contrast(101%);
+  margin-bottom: 15px;
+}
+
+.items h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #c0c0c0;
+}
+.items:hover {
+  transform: scale(1.1) ;
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+/* Education and Portfolio sections */
+#education {
+  margin-top: 40px;
+} 
+
+.edutech {
+ position: relative;
+ margin-bottom: 20px;
+}
+
+.year {
+  font-size: 0.9 rem;
+  color: #a0a0a0;
+  margin-bottom: 5px;
+}
+.degree {
+  color: #e0e0e0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.college {
+  font-style: italic;
+    color: #a0a0a0;
+    margin-bottom: 5px;
+}
+.work {
+  font-style: oblique;
+  font-weight: 600;
+  
+  color: #f9e9e9;
+  margin-bottom: 10px;
+}
+.edufirst , .edusecond {
+  margin-bottom: 30px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.goal {
+  height: 15px;
+  width:  15px;
+  border-radius: 50%;
+  border: 3px solid #FFBF00;
+  position: absolute;
+  top: 5px;
+  left: 0px;
+  z-index: 1;
+}
+.liner {
+  position: absolute;
+  top: 0px;
+  bottom: 0px;
+  left: 5px;
+  border: 2px solid #3a3a3a;
+
+}
+
+/* Projects section */
+
+
+.project-container {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+   gap: 30px;
+}
+.project {
+  
+  display: block; /* add this for anchor tag */
+  background-color: #1e1e1e;
+  border-radius: 12px ;
+  overflow: hidden;
+  border: 1px solid #3a3a3a;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  text-decoration: none; /* remove underline from anchor */
+}
+
+.project a {
+  text-decoration: none;
+  color: inherit; /* keeps text color same */
+}
+
+.project img {
+  display: block; /* ensures proper block layout */
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.project:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+.card {
+  padding: 20px;
+}
+.card h3 {
+  color: #e0e0e0;
+  margin-bottom: 10px;
+}
+.card p {
+  color: #c0c0c0;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+.card span {
+  background-color: rgba(255, 191, 0, 0.1);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: #FFBF00;
+  margin-right: 5px;
+}
+/* For tablets and medium screens */
+@media screen and (max-width: 1024px) {
+    .main-container {
+        grid-template-columns: 200px 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+    .sidebar {
+        height: auto;
+        padding: 20px;
+        position: sticky;
+        top: 0;
+    }
+}
+
+/* For small screens / mobile */
+@media screen and (max-width: 750px) {
+    .main-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 15px;
+    }
+    .sidebar {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+        height: auto;
+        position: static;
+    }
+    #navigation nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .project-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
